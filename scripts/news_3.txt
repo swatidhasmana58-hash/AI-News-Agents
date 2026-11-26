@@ -1,0 +1,17 @@
+[0s-3s] (Hook) Are you tired of losing track of your code changes and ideas in AI projects? Well, there's good news!
+
+[4s-7s] Introducing ctxmem to PyPI. It’s a git-native project memory tool designed for AI coding agents.
+
+[8s-12s] Here’s the best part: it's fully local, no cloud storage required. Say goodbye to syncing issues and privacy concerns.
+
+[13s-16s] With ctxmem, you can easily share your project context with teammates or yourself at a later time without needing an internet connection.
+
+[17s-20s] Want to know more about how it works? Check out the video description below for a quick tutorial!
+
+[21s-24s] Stay ahead in AI development by keeping track of your every thought and change. Try ctxmem today!
+
+[25s-38s] It’s time to make your coding process smoother and more efficient with ctxmem. Follow us for the latest updates on AI tools and techniques!
+
+[39s-45s] Follow for more AI updates! [End Screen]
+
+[Outro Music Fades Out]
